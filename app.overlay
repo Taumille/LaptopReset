@@ -1,0 +1,10 @@
+#include <zephyr/dt-bindings/pwm/pwm.h>
+
+/ {
+    servo: servo {
+        compatible = "pwm-servo";
+        pwms = <&flexpwm1_pwm0 0 PWM_MSEC(20) PWM_POLARITY_NORMAL>;
+        min-pulse = <PWM_MSEC(1)>;
+        max-pulse = <PWM_MSEC(2)>;
+    };
+};
